@@ -1,5 +1,24 @@
-## Hi there 👋
+## Hi, I'm Zunaira 👋
 
+🎓 B.Tech Computer Engineering, 2nd Year | CGPA: 9.51
+🔬 Undergraduate Researcher — Medical Deepfake Detection (Computer Vision|Ongoing)
+📍 Aligarh, India
+
+## 🛠️ Tech Stack
+- Python, C++, PyTorch, OpenCV
+- Computer Vision, Deep Learning
+- Git, Linux
+
+## 🚀 Currently Working On
+- Research on AI-manipulated medical imaging detection (tumor insertion/removal in MRI/CT scans)
+
+## 📂 Featured Projects
+- **pytorch-superpoint** — Keypoint detection & descriptor extraction (CV)
+- **SubSense** — Background subtraction for motion detection (C++, OpenCV)
+- **PeerMentor** — Peer-to-peer university learning platform (Hackathon)
+
+## 📫 Connect
+- LinkedIn: www.linkedin.com/in/zunairakhan3010
 <!--
 **Zunaira3010/Zunaira3010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
